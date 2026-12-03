@@ -11,18 +11,38 @@
 
 </div>
 
-Software Developer and student. Interested in systems and low-level programming, seeking for opportunities to gain hands-on professional experience
+# Hi, I'm Nikita
 
----
+**Backend Engineer | Go · Python · Java**
 
-### What I Work With
+Software developer and student interested in backend engineering, distributed systems, and understanding how software works under the hood.
 
-* **Backend & Systems:** Go (Golang), Node.js + TypeScript, Swift, Java, C#, Rust
-* **Mobile Development:** Flutter (Dart), Swift (UIKit/SwiftUI) 
-* **Databases & Storage:** PostgreSQL, MariaDB, Redis, MongoDB, SQLite
-* **DevOps & Tools:** Docker, Git, CI/CD, Linux, Nix, Neovim, Xcode, Zed, gRPC
+I enjoy building backend services, experimenting with databases and networking, and learning through implementing things from scratch.
 
-### Let's Connect
+## Featured Projects
 
-* **LinkedIn:** [yatoenough](https://www.linkedin.com/in/yatoenough/)
-* **Email:** yatoenough@gmail.com
+| Project | Description | Tech |
+|---|---|---|
+| [credit_scoring](https://github.com/yatoenough/credit_scoring) | Credit scoring REST API with model training, input validation, automated tests and Docker deployment. | Python, FastAPI, SQLite, Docker |
+| [miniredis](https://github.com/yatoenough/miniredis) | Minimal Redis-inspired server with TCP communication, basic commands and AOF persistence. | Go, TCP, File I/O |
+| [gosh](https://github.com/yatoenough/gosh) | Unix-like shell featuring command history, autocompletion and process execution. | Go, CLI |
+| [crunch](https://github.com/yatoenough/crunch) | Terminal-based guitar signal processor. | Rust, Audio Processing |
+
+## Technologies
+
+**Languages**
+
+Go · Python · Rust · Java · TypeScript · Swift
+
+**Backend & Databases**
+
+gRPC · REST APIs · PostgreSQL · Redis · SQLite · GraphQL
+
+**Infrastructure & Tools**
+
+Docker · Docker Compose · Git · Linux · GitHub Actions · Nix
+
+## Contact
+
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/yatoenough/)
+- Telegram: [yatoenough](https://t.me/yatoenough)
