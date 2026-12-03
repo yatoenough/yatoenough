@@ -25,6 +25,7 @@ I enjoy building backend services, experimenting with databases and networking, 
 |---|---|---|
 | [credit_scoring](https://github.com/yatoenough/credit_scoring) | Credit scoring REST API with model training, input validation, automated tests and Docker deployment. | Python, FastAPI, SQLite, Docker |
 | [miniredis](https://github.com/yatoenough/miniredis) | Minimal Redis-inspired server with TCP communication, basic commands and AOF persistence. | Go, TCP, File I/O |
+| [tcpchat](https://github.com/yatoenough/tcpchat) | multi-client TCP chat server built with concurrent connection handling, message broadcasting, and thread-safe client management | Go, TCP, TUI |
 | [gosh](https://github.com/yatoenough/gosh) | Unix-like shell featuring command history, autocompletion and process execution. | Go, CLI |
 | [crunch](https://github.com/yatoenough/crunch) | Terminal-based guitar signal processor. | Rust, Audio Processing |
 
