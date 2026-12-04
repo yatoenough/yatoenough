@@ -23,7 +23,7 @@ I enjoy building backend services, experimenting with databases and networking, 
 
 | Project | Description | Tech |
 |---|---|---|
-| [tcpchat](https://github.com/yatoenough/tcpchat) | Amulti-client TCP chat server built with concurrent connection handling, message broadcasting, thread-safe client management and e2e encryption | Go, TCP, TUI |
+| [tcpchat](https://github.com/yatoenough/tcpchat) | A multi-client TCP chat server built with concurrent connection handling, message broadcasting, thread-safe client management and e2e encryption | Go, TCP, TUI |
 | [credit_scoring](https://github.com/yatoenough/credit_scoring) | Credit scoring REST API with model training, input validation, automated tests and Docker deployment. | Python, FastAPI, SQLite, Docker |
 | [miniredis](https://github.com/yatoenough/miniredis) | Minimal Redis-inspired server with TCP communication, basic commands and AOF persistence. | Go, TCP, File I/O |
 | [gosh](https://github.com/yatoenough/gosh) | Unix-like shell featuring command history, autocompletion and process execution. | Go, CLI |
