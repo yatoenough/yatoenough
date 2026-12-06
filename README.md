@@ -24,7 +24,7 @@ I enjoy building backend services, experimenting with databases and networking, 
 | Project | Description | Tech |
 |---|---|---|
 | [tcpchat](https://github.com/yatoenough/tcpchat) | A multi-client TCP chat server built with concurrent connection handling, message broadcasting, thread-safe client management and e2e encryption | Go, TCP, TUI |
-| [payments_service](https://github.com/yatoenough/payments_service) | A small async idempotent payment service built with Spring Boot and PostgreSQL. | Java, Spring Boot, PostgreSQL, Idempotency |
+| [payments_service](https://github.com/yatoenough/payments_service) | A small async idempotent payment service built with Spring Boot and PostgreSQL. | Java, Spring Boot, PostgreSQL, Idempotency, Python, Streamlit |
 | [credit_scoring](https://github.com/yatoenough/credit_scoring) | Credit scoring REST API with model training, input validation, automated tests and Docker deployment. | Python, FastAPI, SQLite, Docker |
 | [miniredis](https://github.com/yatoenough/miniredis) | Minimal Redis-inspired server with TCP communication, basic commands and AOF persistence. | Go, TCP, File I/O |
 | [crow](https://github.com/yatoenough/crow) | A small self-hosted cron job runner for a single user | Go, cron jobs, REST API |
